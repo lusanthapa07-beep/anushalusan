@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animated Website</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        overflow-x: hidden;
+        background: linear-gradient(270deg, #6a11cb, #2575fc);
+        background-size: 400% 400%;
+        animation: gradientBG 10s ease infinite;
+        color: white;
+    }
+
+    @keyframes gradientBG {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+    }
+
+    header {
+        text-align: center;
+        padding: 80px 20px;
+        animation: fadeIn 2s ease-in;
+    }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    h1 {
+        font-size: 3em;
+    }
+
+    p {
+        font-size: 1.2em;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 20px;
+        background: white;
+        color: #2575fc;
+        border-radius: 25px;
+        text-decoration: none;
+        font-weight: bold;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .btn:hover {
+        transform: scale(1.1);
+        box-shadow: 0 0 15px rgba(255,255,255,0.6);
+    }
+
+    .circle {
+        position: absolute;
+        border-radius: 50%;
+        background: rgba(255,255,255,0.2);
+        animation: float 8s infinite ease-in-out;
+    }
+
+    .circle:nth-child(1) {
+        width: 100px;
+        height: 100px;
+        top: 20%;
+        left: 10%;
+    }
+
+    .circle:nth-child(2) {
+        width: 150px;
+        height: 150px;
+        top: 60%;
+        left: 70%;
+        animation-duration: 12s;
+    }
+
+    .circle:nth-child(3) {
+        width: 80px;
+        height: 80px;
+        top: 40%;
+        left: 40%;
+        animation-duration: 10s;
+    }
+
+    @keyframes float {
+        0%,100% { transform: translateY(0); }
+        50% { transform: translateY(-30px); }
+    }
+
+    footer {
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+        text-align: center;
+        padding: 10px;
+        background: rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="circle"></div>
+<div class="circle"></div>
+<div class="circle"></div>
+
+<header>
+    <h1>Animated Website</h1>
+    <p>Beautiful animations with pure HTML & CSS</p>
+    <a href="#" class="btn" onclick="showMessage()">Click Me</a>
+</header>
+
+<footer>
+    <p>© 2026 Animated Page</p>
+</footer>
+
+<script>
+function showMessage() {
+    alert("✨ Animation makes websites fun!");
+}
+</script>
+
+</body>
+</html>
